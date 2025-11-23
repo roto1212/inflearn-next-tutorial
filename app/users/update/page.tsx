@@ -8,8 +8,8 @@ export default function UpdateUserPage() {
 
   return <div>
     <h1>유저 업데이트 페이지</h1>
-    <input type="email" value={user.email} onChange={e => setUser((prev) => ({...prev, email: e.target.value}))} />
-    <input type="text" value={user.name} onChange={e => setUser((prev) => ({...prev, name: e.target.value}))} />
+    <input type="email" placeholder="이메일 입력해유" value={user.email} onChange={e => setUser((prev) => ({...prev, email: e.target.value}))} />
+    <input type="text" placeholder="name" value={user.name} onChange={e => setUser((prev) => ({...prev, name: e.target.value}))} />
     <Link href="/users/updated-user">업데이트 된 유저</Link>
   </div>
 }
